@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Hotel.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Hotel.Gost\\Hotel.Gost.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Hotel.Osoblje\\Hotel.Osoblje.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\faks\PRMUIS\Projekat\Domain\bin\Debug\Domain.dll
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\faks\PRMUIS\Projekat\Domain\bin\Debug\Domain.pdb
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\faks\PRMUIS\Projekat\Domain\obj\Debug\Domain.csproj.AssemblyReference.cache
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\faks\PRMUIS\Projekat\Domain\obj\Debug\Domain.csproj.CoreCompileInputs.cache
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\faks\PRMUIS\Projekat\Domain\obj\Debug\Domain.dll
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\faks\PRMUIS\Projekat\Domain\obj\Debug\Domain.pdb
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\PROJEKATMREZEFINALE\Projekat\Domain\bin\Debug\Domain.dll
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\PROJEKATMREZEFINALE\Projekat\Domain\bin\Debug\Domain.pdb
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\PROJEKATMREZEFINALE\Projekat\Domain\obj\Debug\Domain.csproj.AssemblyReference.cache
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\PROJEKATMREZEFINALE\Projekat\Domain\obj\Debug\Domain.csproj.CoreCompileInputs.cache
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\PROJEKATMREZEFINALE\Projekat\Domain\obj\Debug\Domain.dll
+C:\Users\djuka\OneDrive - Univerzitet u Novom Sadu\Desktop\PROJEKATMREZEFINALE\Projekat\Domain\obj\Debug\Domain.pdb
